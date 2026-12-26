@@ -3,7 +3,7 @@
 
 package:
   name: r-ggimage
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0691f1854d212450389148d5f95a3bddb6742829704cb19b7b9367e688ea7a7b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
